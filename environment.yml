@@ -1,0 +1,13 @@
+name: eps2sac
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy>=1.26,<2
+  - pandas>=2.2,<3
+  - obspy>=1.5,<2
+  - joblib>=1.5,<2
+  - ipykernel>=6,<8
+  - nbformat>=5.10,<6
+  - jupyterlab>=4,<5
+  - pip>=24
