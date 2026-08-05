@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.tmp
+daily_sac_parallel/
+output/
+outputs/
